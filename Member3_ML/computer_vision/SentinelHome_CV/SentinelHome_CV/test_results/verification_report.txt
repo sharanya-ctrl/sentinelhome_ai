@@ -1,0 +1,33 @@
+SentinelHome AI - Member 2 CV Verification
+==========================================
+
+Environment
+-----------
+Python: 3.12.10
+OpenCV: 5.1.0
+Ultralytics: 8.4.249
+NumPy: 2.5.5
+pytest: 9.2.0
+pytest-cov: 7.1.0
+
+Automated checks
+----------------
+Syntax compilation: passed
+Dependency and package imports: passed
+pytest tests -v: 26 passed
+pytest coverage run: 26 passed
+Coverage for computer_vision: 92%
+
+Live camera smoke checks
+------------------------
+Camera index 0 opened successfully.
+A live frame of size 640 x 480 was captured and passed to the actual YOLOv8n
+model. Inference and annotated-frame creation completed successfully.
+main.py was also run with the actual camera and model for three live frames.
+The smoke-test driver supplied the Q key result after those frames so that the
+normal cleanup path ran without leaving an interactive camera window open.
+One annotated live-frame sample is saved as live_camera_smoke_test.jpg.
+
+This is a smoke test only, not a measurement of model accuracy. The three-frame
+main.py smoke test did not simulate a human physically pressing Q. No video
+recording was made. Raspberry Pi camera hardware was not available for testing.

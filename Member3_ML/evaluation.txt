@@ -1,0 +1,7 @@
+SENTINELHOME AI - TRAINING STATUS
+
+No valid trained model or real accuracy result is available.
+
+The 317 supplied hardware readings contain sensor and timestamp fields only.
+No aligned real camera observations or verified activity labels are available.
+Training was not performed and no fake evaluation results are reported.

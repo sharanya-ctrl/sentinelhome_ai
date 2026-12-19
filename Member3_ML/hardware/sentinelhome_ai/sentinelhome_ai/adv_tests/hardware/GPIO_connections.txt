@@ -1,0 +1,26 @@
+SentinelHome AI - Hardware pin reference
+
+Raspberry Pi 3, BCM numbering:
+
+Component          BCM GPIO    Physical pin
+PIR OUT             GPIO 17     Pin 11
+Reed switch signal  GPIO 27     Pin 13
+Buzzer control      GPIO 22     Pin 15
+
+PIR:
+- VCC and GND according to the sensor module label.
+- OUT connects to GPIO 17 only if its output is 3.3V-safe.
+- Raspberry Pi GPIO pins are NOT 5V tolerant. Check PIR OUT voltage before connecting.
+
+Reed switch:
+- One contact to GPIO 27.
+- Other contact to GND.
+- Software uses the internal pull-up (PUD_UP).
+- Expected with this wiring: 1 = open, 0 = closed.
+
+Buzzer:
+- This sample assumes the already-tested buzzer circuit is safe for GPIO control.
+- If the buzzer requires more current than a GPIO pin can supply, use a suitable transistor driver.
+- Do not connect a high-current buzzer directly to a GPIO pin.
+
+Power off the Raspberry Pi before changing any wiring.

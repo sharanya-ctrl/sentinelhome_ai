@@ -1,0 +1,22 @@
+import RPi. GPIO as GPIO
+import time
+
+PIR_PIN = 11
+DOOR_PIN=13
+BUZ_PIN=15
+
+GPIO.setmode(GPIO.BOARD)
+GPIO.setwarnings(False)
+GPIO.setup(BUZ_PIN,GPIO.OUT, initial=GPIO.LOW)
+GPIO.setup(DOOR_PIN,GPIO.IN, pull_up_down=GPIO.PUD_UP)
+GPIO.setup(PIR_PIN,GPIO.IN)
+
+try:
+	input("\nSTAGE1: press enter to test buzzer rpi15")
+	for i in range(1,4):
+		print(f"Beep{i}/3->HIGH")
+		GPIO.output(BUZ_PIN, GPIO.HIGH)
+		time.sleep(0.25)
+		 
+
+GPIO.setmode(GPIO.BOARD) 

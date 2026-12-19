@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+*.py[cod]
+*.tmp
+*.temp
+*.log
+*.pt
+*.onnx
+*.engine
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
