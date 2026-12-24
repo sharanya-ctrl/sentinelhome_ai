@@ -1,0 +1,4 @@
+timestamp,pir_motion,door_open,cv_person_detected,ml_prediction,buzzer_triggered,crewai_decision
+2026-12-24 19:41:34,True,True,True,INTRUSION,True,BUZZER_ACTION: ON  ALERT_MESSAGE: HIGH THREAT DETECTED: Unauthorized human presence and physical breach confirmed by door and motion sensors. Automated home defense alarms have been activated.
+2026-12-24 19:47:51,True,True,False,,True,BUZZER_ACTION: ON  ALERT_MESSAGE: Emergency: Primary entry point breached during the night with confirmed motion detected. Immediate security protocols activated.
+2026-12-24 19:55:14,True,True,True,,True,BUZZER_ACTION: ON ALERT_MESSAGE: Emergency: Physical breach confirmed and unauthorized intruder detected inside your home. Immediate security response initiated.
